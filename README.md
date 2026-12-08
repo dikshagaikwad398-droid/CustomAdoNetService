@@ -18,6 +18,7 @@ Modern web applications avoid querying the database on every incoming HTTP reque
 5. Configuration & Verification : 
 Configure the SQL Server connection string and cache expiration duration inside appsettings.json:
 <img width="818" height="227" alt="image" src="https://github.com/user-attachments/assets/2bccaee1-7157-4ff3-8e9e-e36cddcfbbc9" />
+
 Verification Results:
 •	Initial GET /api/products request returns "source": "SQLServer_DisconnectedDataSet" confirming data retrieval via SqlDataAdapter and DataSet.
 •	Subsequent GET /api/products requests within 60 seconds return "source": "MemoryCache" confirming in-memory caching without hitting SQL Server.
