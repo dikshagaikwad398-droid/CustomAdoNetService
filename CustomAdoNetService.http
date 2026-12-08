@@ -1,0 +1,6 @@
+@CustomAdoNetService_HostAddress = http://localhost:5186
+
+GET {{CustomAdoNetService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
